@@ -21,7 +21,7 @@ No AI model is embedded in the application.
 
 ## One thing fixed by hand
 
-I checked the combined schedule sorting and ensured that scenes and cast calls appear in chronological order. I also verified that scenes appear before cast calls when they have the same scheduled time.
+I noticed that the shared call sheet preview occupied only part of the desktop workspace, leaving unnecessary blank space on the right. I adjusted the workspace grid to use a single full-width column for shared views and verified the updated layout.
 
 ## What I cut
 
