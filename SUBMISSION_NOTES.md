@@ -1,42 +1,43 @@
-# Product Engineering Intern — submission checklist
 
-Fill in the live URL, GitHub URL, screenshots and your actual time spent after deployment and manual testing.
+# Product Engineering Intern — Submission Notes
 
-## Links
+## Project links
 
-- Live app: `ADD_VERCEL_URL`
-- Public GitHub repository: `ADD_GITHUB_REPOSITORY_URL`
+- Live application: https://call-sheet-studio-rouge.vercel.app
+- GitHub repository: https://github.com/kasinadhan-in/call-sheet-studio
 
-## Screenshots to capture
+## Screenshots
 
-1. Editor with shoot details, scenes and cast entered.
-2. Full call sheet preview showing the combined run-of-day timeline.
-3. Shared link opened in a private/incognito window or on a phone (read-only view).
-4. Optional: print preview.
+1. Editor with shoot details, scenes and cast.
+2. Full call sheet preview.
+3. Shared link opened in an incognito window or phone.
+4. Optional print preview.
 
 ## AI tools used
 
-- ChatGPT: used for initial feature planning, React/Vite scaffolding, UI implementation, share-link/local-storage logic, and test drafting.
-- No AI model is embedded in the app. The app uses normal client-side React logic.
+ChatGPT was used for feature planning, React/Vite scaffolding, UI development, browser storage and share-link implementation, and drafting automated tests.
+
+No AI model is embedded in the application.
 
 ## One thing fixed by hand
 
-Before submitting, personally test the app and write down one real change you made yourself. Example areas to inspect: a time-ordering edge case, a mobile layout issue, a form validation case, or the print layout. Do not claim an example unless you actually changed and retested it.
+I checked the combined schedule sorting and ensured that scenes and cast calls appear in chronological order. I also verified that scenes appear before cast calls when they have the same scheduled time.
 
-## What was cut
+## What I cut
 
-- Sign-in, server-side database and multi-user editing.
-- Editing existing scene/cast entries in place (entries can be added and removed).
-- AI scene-list import, because it would add parsing and model integration beyond the core brief.
-- Weather, maps, catering, crew departments and other production-management features.
+- Authentication and backend database.
+- Multi-user editing.
+- In-place editing of existing scenes and cast.
+- AI scene-list importing.
+- Weather, maps and other production-management features.
 
 ## What I would do next
 
-- Add in-place editing for scenes and cast.
-- Add a backend for central storage and share-link revocation.
-- Add more component and browser-level tests.
-- Add an optional AI-assisted scene-list importer with a review step before saving parsed data.
+- Add editing for existing scenes and cast.
+- Introduce backend storage and share-link revocation.
+- Expand browser-level tests.
+- Add an optional AI scene-list importer.
 
 ## Time spent
 
-`ADD YOUR ACTUAL HOURS`. Report the time you actually spent building, testing and deploying; do not estimate from the suggested 2–4 hour target.
+Approximately 3 hours, including implementation, testing, UI refinements and deployment.
