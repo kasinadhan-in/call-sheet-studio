@@ -17,7 +17,7 @@ const sampleSheet = () => ({
   cast: [
     { id: 'c1', name: 'Aarav Menon', character: 'Karthik', callTime: '06:15' },
     { id: 'c2', name: 'Neha Thomas', character: 'Natasha', callTime: '07:00' },
-    { id: 'c3', name: 'Rohan Das', character: 'Justin Davis', callTime: '10:00' },
+    { id: 'c3', name: 'Rohan Das', character: 'Justin', callTime: '10:00' },
   ],
 });
 
@@ -193,7 +193,7 @@ function App() {
           <div className="preview-toolbar no-print">
             <div><p className="kicker">LIVE OUTPUT / 02</p><span>CALL SHEET PREVIEW</span></div>
             <div className="preview-actions">
-              {!readOnly && <button className="button button-outline" onClick={shareSheet}>Copy link <span>↗</span></button>}
+              
               <button className="button button-orange" onClick={() => window.print()}>Print / PDF <span>↗</span></button>
             </div>
           </div>
