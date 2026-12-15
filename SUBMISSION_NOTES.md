@@ -40,4 +40,4 @@ I noticed that the shared call sheet preview occupied only part of the desktop w
 
 ## Time spent
 
-Approximately 3 hours, including implementation, testing, UI refinements and deployment.
+Approximately 4 hours, including implementation, testing, UI refinements and deployment.
