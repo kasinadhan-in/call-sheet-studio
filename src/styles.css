@@ -49,6 +49,9 @@ button:disabled { cursor: not-allowed; opacity: .5; }
 .toast { position: fixed; z-index: 30; top: 88px; left: 50%; transform: translateX(-50%); max-width: calc(100vw - 30px); background: var(--paper); color: var(--ink); padding: 13px 18px; box-shadow: 0 12px 45px #0005; font-size: 12px; }
 
 .workspace { display: grid; grid-template-columns: minmax(355px, 41%) minmax(0, 59%); min-height: calc(100vh - 122px); }
+.shared-mode .workspace {
+  grid-template-columns: minmax(0, 1fr);
+}
 .editor-panel { padding: 54px clamp(24px, 5vw, 72px) 40px 5.4vw; border-right: 1px solid var(--line); }
 .panel-heading { display: flex; justify-content: space-between; gap: 20px; align-items: flex-start; }
 .kicker { margin: 0 0 13px; color: var(--orange); font: 10px var(--mono); letter-spacing: .13em; }
