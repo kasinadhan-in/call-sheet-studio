@@ -41,4 +41,4 @@ AI assistance was used to scaffold the React/Vite structure, draft the UI and im
 
 ## Scope choices
 
-Included the required shoot details, scenes, cast, chronological call sheet, browser saving and public share link. Also included print/PDF support and two small helper tests. Left out accounts, backend storage, multi-user editing, weather, maps, catering and production notes to keep the task small and usable.
+Included the required shoot details, scenes, cast, chronological call sheet, browser saving and public share link. Also included print/PDF support and three automated tests. Left out accounts, backend storage, multi-user editing, weather, maps, catering and production notes to keep the task small and usable.
